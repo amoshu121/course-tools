@@ -1,8 +1,20 @@
 # Course Tools
 
-[![Checks](https://github.com/amoshu121/course-tools/actions/workflows/checks.yml/badge.svg)](https://github.com/amoshu121/course-tools/actions/workflows/checks.yml)
+Search a set of lesson notes, return the source passage and give Gemini up to two rounds of tool calls to refine a question.
 
-A compact tool-calling component extracted from a course Q&A project. A Gemini adapter can select a lesson outline or retrieve a passage, refine the request once, then return an answer. The example uses three short original notes about retrieval.
+**[▶ Search the notes](https://amoshu121.github.io/course-tools/)**　 · 　[Quick start](#run-offline)　 · 　[Gemini adapter](backend/ai_generator.py)　 · 　[Checks](https://github.com/amoshu121/course-tools/actions/workflows/checks.yml)
+
+[![Local search returns the matching lesson and passage for a question about recall](docs/preview.png)](https://amoshu121.github.io/course-tools/)
+
+*The browser runs keyword retrieval on three original notes. The optional Gemini integration runs from Python.*
+
+### Try three queries
+
+| Search | Expected result |
+| --- | --- |
+| `overlapping chunks` | **01 · Indexing** explains how to split a long document. |
+| `What is recall at k?` | **03 · Evaluation** defines the metric and links it to the first k results. |
+| `photosynthesis` | No matching passage. |
 
 ## Run offline
 
